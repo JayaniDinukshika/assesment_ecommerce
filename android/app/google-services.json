@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "220631885081",
+    "project_id": "jobassesment-6efe7",
+    "storage_bucket": "jobassesment-6efe7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:220631885081:android:786b674b1e52a5a6925188",
+        "android_client_info": {
+          "package_name": "com.example.assessment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYPs-xxHkLXoPYlF8xCNFNRCTlvuy9s3E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
