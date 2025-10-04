@@ -8,6 +8,7 @@ import '../widgets/app_footer.dart';
 import '../widgets/app_drawer.dart';
 import '../widgets/product_card.dart';
 import '../providers/cart_provider.dart';
+import 'product_details_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -192,11 +193,7 @@ class _HomeScreenState extends State<HomeScreen> {
                           'Showing ${filteredProducts.length} of $totalItems products',
                           style: const TextStyle(fontSize: 14, color: Colors.grey),
                         ),
-                        if (hasMore)
-                          Text(
-                            'Page ${((skip - itemsPerPage) / itemsPerPage).ceil() + 1}',
-                            style: const TextStyle(fontSize: 14, color: Colors.grey),
-                          ),
+
                       ],
                     ),
                   ),
@@ -260,6 +257,14 @@ class _HomeScreenState extends State<HomeScreen> {
                               SnackBar(content: Text('Error: $e')),
                             );
                           }
+                        },
+                        onTap: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => ProductDetailsScreen(product: product),
+                            ),
+                          );
                         },
                       );
                     },
